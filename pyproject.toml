@@ -1,0 +1,9 @@
+[project]
+name = "plagfree-3"
+version = "0.1.0"
+description = "Proyecto de agentes para automatizar una empresa de fumigacion."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

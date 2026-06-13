@@ -1,0 +1,34 @@
+{
+  "company": "Plagfree",
+  "default_language": "es",
+  "approval_rules": {
+    "always_require_human_approval": [
+      "publicar_campana",
+      "enviar_promocion_masiva",
+      "aplicar_descuento",
+      "confirmar_turno",
+      "cancelar_servicio",
+      "prometer_resultado_garantizado",
+      "dar_indicaciones_de_uso_de_quimicos_al_cliente"
+    ]
+  },
+  "lead_required_fields": [
+    "nombre",
+    "telefono",
+    "direccion_o_zona",
+    "tipo_de_plaga",
+    "tipo_de_propiedad",
+    "superficie_aproximada"
+  ],
+  "urgency_keywords": {
+    "alta": ["infestacion", "urgente", "hoy", "restaurante", "local gastronomico", "cocina", "alacran", "rata"],
+    "media": ["cucarachas", "roedores", "chinches", "hormigas"],
+    "baja": ["consulta", "preventivo", "mantenimiento", "presupuesto"]
+  },
+  "agent_routing_keywords": {
+    "sandro_coord_gral": ["salud empresa", "visibilidad", "indicadores", "crecimiento", "prioridad", "estrategia"],
+    "john_marketing": ["campana", "marketing", "promo", "promocion", "cliente nuevo", "publicidad"],
+    "hector_finanzas": ["pago", "cobranza", "cobrar", "factura", "deuda", "finanza"],
+    "tito_coord_operativo": ["turno", "agenda", "visita", "ruta", "servicio", "confirmacion", "nps"]
+  }
+}

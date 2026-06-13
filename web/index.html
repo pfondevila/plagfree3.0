@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plagfree 3.0 - Nuevo Equipo AI</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="team-panel" aria-label="Equipo AI">
+        <div class="brand">
+          <img src="./assets/nuevo-equipo-ai.jpeg" alt="Diagrama Nueva PlagFree" />
+          <div>
+            <p>Plagfree 3.0</p>
+            <h1>Nuevo Equipo AI</h1>
+          </div>
+        </div>
+
+        <div class="agent-list" id="agentList"></div>
+      </aside>
+
+      <section class="workspace" aria-label="Chat con agentes">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Centro de comando</p>
+            <h2>Dialoga con los agentes usando @</h2>
+          </div>
+          <button class="ghost-button" id="clearButton" type="button">Limpiar chat</button>
+        </header>
+
+        <section class="quick-actions" aria-label="Acciones rapidas">
+          <button type="button" data-message="@Sandro dame visibilidad de la salud de la empresa esta semana">Salud empresa</button>
+          <button type="button" data-message="@John arma una promocion para conseguir clientes nuevos en consorcios">Campana</button>
+          <button type="button" data-message="@Hector revisa pagos pendientes y prioriza cobranzas">Cobranzas</button>
+          <button type="button" data-message="@Tito agenda fumigacion para cliente Garcia manana 10:00 en direccion Av Santa Fe 1234 Palermo por cucarachas">Agendar fumigacion</button>
+        </section>
+
+        <section class="calendar-card" aria-label="Calendario semanal de fumigaciones">
+          <div class="calendar-toolbar">
+            <button type="button" id="previousWeekButton">Anterior</button>
+            <div>
+              <p class="eyebrow">Calendario</p>
+              <h3 id="weekLabel">Semana actual</h3>
+            </div>
+            <div class="calendar-actions">
+              <button type="button" id="todayButton">Hoy</button>
+              <button type="button" id="nextWeekButton">Siguiente</button>
+            </div>
+          </div>
+          <div class="week-grid" id="weekGrid"></div>
+        </section>
+
+        <section class="chat-card">
+          <div class="messages" id="messages" aria-live="polite"></div>
+          <form class="composer" id="composer">
+            <input
+              id="messageInput"
+              autocomplete="off"
+              placeholder="@Tito agenda fumigacion para cliente Garcia manana 10:00 en direccion Av Santa Fe 1234"
+              aria-label="Mensaje para el equipo AI"
+            />
+            <button type="submit">Enviar</button>
+          </form>
+        </section>
+      </section>
+
+      <aside class="context-panel" id="contextPanel" aria-label="Contexto operativo">
+        <button class="panel-close-button" id="closeContextButton" type="button">Ocultar panel</button>
+        <section>
+          <p class="eyebrow">Ruteo</p>
+          <h2 id="activeAgentName">Sandro</h2>
+          <p id="activeAgentRole">Coordinador General</p>
+        </section>
+
+        <section class="rules">
+          <h3>Como hablarles</h3>
+          <p>Usa @Sandro, @John, @Hector o @Tito al comienzo del mensaje. Si no pones @, la app elige por contenido.</p>
+        </section>
+
+        <section class="agenda-panel">
+          <div class="section-heading">
+            <h3>Agenda Tito</h3>
+            <button class="text-button" id="clearAgendaButton" type="button">Borrar</button>
+          </div>
+          <ul id="agendaList"></ul>
+        </section>
+
+        <section class="activity">
+          <h3>Ultimas acciones</h3>
+          <ul id="activityLog"></ul>
+        </section>
+      </aside>
+
+      <button class="panel-toggle-tab" id="toggleContextButton" type="button" aria-pressed="false">Ocultar panel</button>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

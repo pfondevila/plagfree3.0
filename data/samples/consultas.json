@@ -1,0 +1,22 @@
+[
+  {
+    "id": "consulta_001",
+    "channel": "whatsapp",
+    "message": "Necesitamos coordinar una visita y armar ruta para servicios en Palermo."
+  },
+  {
+    "id": "consulta_002",
+    "channel": "web",
+    "message": "Hay varias facturas pendientes y quiero impulsar cobranza esta semana."
+  },
+  {
+    "id": "consulta_003",
+    "channel": "whatsapp",
+    "message": "Armemos una promocion para conseguir clientes nuevos de mantenimiento preventivo."
+  },
+  {
+    "id": "consulta_004",
+    "channel": "interno",
+    "message": "Necesito visibilidad de la salud de la empresa y oportunidades de crecimiento."
+  }
+]
